@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/aniiket777/aniiket777/main/banner.svg" width="100%" alt="Aniket Shridhar Rathod — Computer Engineering at VIT Pune" />
+  <img src="https://raw.githubusercontent.com/aniiket777/aniiket777/main/banner.svg" width="100%" alt="Aniket Rathod — Computer Engineering at VIT Pune" />
   <br />
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=720&lines=Full-stack+development;AI-powered+applications;Learning+by+building" alt="Full-stack development · AI-powered applications · Learning by building" />
   <br />
